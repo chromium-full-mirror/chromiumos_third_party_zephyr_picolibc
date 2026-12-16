@@ -522,13 +522,13 @@
 .endm
 
 .macro	ASM_ALIAS_THUMB_STATE new old
-	.global	\new
+	.weak	\new
 	.type	\new, %function
 	.thumb_set	\new, \old
 .endm
 
 .macro	ASM_ALIAS_ARM_STATE new old
-	.global	\new
+	.weak	\new
 	.type	\new, %function
 	.set	\new, \old
 .endm
